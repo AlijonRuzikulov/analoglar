@@ -1,0 +1,48 @@
+{
+  "name": "fair-value-registry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/dev.js",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --test tests/*.test.js",
+    "docs": "node scripts/openapi.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "@electric-sql/pglite-postgis": "^0.3.2",
+    "@fontsource/inter": "^5.3.1",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@supabase/supabase-js": "^2.120.0",
+    "clsx": "^2.1.1",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.89.0",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^3.7.3",
+    "uzbgeo": "^2.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "autoprefixer": "^10.7.1",
+    "playwright-core": "^1.65.2",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
